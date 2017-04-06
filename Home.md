@@ -30,8 +30,8 @@ Perro: Cuidado y Educación              •	Cuidados
                                         •	Curiosidades
                                         •	Belleza
 
-Love my Dog                             •	Contiene acceso a la ubicación para mostrar los lugares de urgencia y 
-(Nuestra aplicación)                            veterinarias cercanas
+Love my Dog (Nuestra aplicación)        •	Contiene acceso a la ubicación para mostrar los lugares de 
+                                                urgencia y veterinarias cercanas
                                         •	Contiene un chat privado entre familiares para saber las necesidades del 
                                                 perro
                                         •	Avisa cuando hay que alimentar, vacunar, bañar al perro a través de 
